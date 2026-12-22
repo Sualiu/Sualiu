@@ -1,9 +1,5 @@
 <div align="center">
   <img src="https://count.getloli.com/get/@sualiu" width="500" alt="avatar" />
-  <h1>Hi, I'm Sualiu! (｡･ω･｡)ﾉ♡</h1>
-  <p>
-    <img src="https://img.shields.io/badge/PHP-❤-ff69b4?style=flat-square"/>
-  </p>
 </div>
 
 <div align="center">
